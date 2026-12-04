@@ -1,0 +1,167 @@
+:root {
+    --angel: white;
+    --dark: black;
+    --orange: #FB6202;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+}
+
+img {
+    width: 100%;
+}
+
+.hamburger {
+    display: none;
+}
+
+/* Header Styling */
+
+.logo {
+    width: 15%;
+}
+
+.cart{
+    width: 2%;
+}
+
+.header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    padding-top: 20px;
+
+    background-color: var(--dark);
+}
+
+
+/* Nav links styling */
+
+.nav_links {
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+
+.nav_links a {
+    text-decoration: none;
+    color: var(--angel);
+}
+
+/* header botton */
+
+.shop_now{
+    width: 80px;
+    height: 30px;
+
+    border-radius: 10px;
+    border: none;
+
+    background-color: var(--orange);
+    color: var(--angel);
+}
+
+
+/* first section */
+
+.first_section{
+    background-image: url(/assets/images/hero/hero.png);
+    background-repeat: no-repeat;
+    background-position: -530px;
+
+    color: var(--angel);
+
+    height: 90vh;
+}
+
+.first_content{
+    padding: 70px;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* Responsiveness */
+
+@media screen and (min-width: 280px) and (max-width: 575px) {
+
+    /* Header */
+    .header {
+        position: relative;
+        justify-content: space-between;
+        padding: 15px 20px;
+    }
+
+    /* Logo */
+    .logo {
+        width: 35%;
+    }
+
+    /* Hamburger icon */
+    .hamburger {
+        display: block;
+        font-size: 3rem;
+        cursor: pointer;
+        color: black;
+        z-index: 1001;
+    }
+
+    /* Navigation links */
+    .nav_links {
+        position: absolute;
+        top: 70%;
+        left: 0;
+
+        width: 150%;
+        background-color: white;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+
+        padding: 25px 0;
+
+        /* Hide menu initially */
+        display: none;
+
+        z-index: 1000;
+    }
+
+    /* Show navigation when hamburger is clicked */
+    .nav_links.active {
+        display: flex;
+    }
+
+    /* Navigation links styling */
+    .nav_links a {
+        font-size: 1.5rem;
+        color: black;
+    }
+
+    /* Talk button */
+    .talk {
+        display: none;
+    }
+
+}
